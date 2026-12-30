@@ -40,6 +40,7 @@
     { "romaji": "gedan no kamae",  "english": "Lower stance",                  "kana": "げだんのかまえ", "kanji": "下段の構え", "category": "kamae",     "order": 3 },
     { "romaji": "wakigamae",       "english": "Side stance (sword held back and hidden at the hip)", "kana": "わきがまえ", "kanji": "脇構え", "category": "kamae", "order": 4 },
     { "romaji": "iaigoshi",        "english": "Common front hip/stance position used in iai", "kana": "いあいごし", "kanji": "居合腰", "category": "kamae", "order": 5 },
+    { "romaji": "hassō no kamae",  "english": "Eight-aspect stance (sword held beside the head, tsuba at ear height, kissaki angled up and back)", "kana": "はっそうのかまえ", "kanji": "八相の構え", "category": "kamae", "order": 6 },
     { "romaji": "kata",            "english": "Prescribed form",               "kana": "かた",           "kanji": "型",       "category": "kata",        "order": 1 },
     { "romaji": "ippon-me",        "english": "1st kata",                      "kana": "いっぽんめ",     "kanji": "一本目",   "category": "kata", "order": 2 },
     { "romaji": "nihon-me",        "english": "2nd kata",                      "kana": "にほんめ",       "kanji": "二本目",   "category": "kata", "order": 3 },
