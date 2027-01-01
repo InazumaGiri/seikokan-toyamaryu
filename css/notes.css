@@ -149,6 +149,60 @@
 }
 
 /* ------------------------------------------------------------
+   Student navigation (Terminology | Sword Parts)
+   Larger, heavier links so the section names are easy to find
+   ------------------------------------------------------------ */
+.nav-links {
+    gap: 1.25rem;
+    align-items: center;
+}
+
+.nav-links a {
+    font-size: 1.15rem;
+    font-weight: 500;
+}
+
+.nav-links a[aria-current="page"] {
+    color: var(--matcha-green);
+}
+
+.nav-links a[aria-current="page"]::after {
+    width: 100%;
+}
+
+.nav-links .nav-sep {
+    font-size: 1.4rem;
+    color: var(--silver-gray);
+    list-style: none;
+}
+
+/* ------------------------------------------------------------
+   Sword Parts page
+   ------------------------------------------------------------ */
+.sword-figure {
+    margin: 0 auto 2.5rem;
+    max-width: 760px;
+    background: var(--paper-white);
+    padding: 1.25rem;
+    box-shadow: 0 4px 20px var(--subtle-shadow);
+}
+
+.sword-figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.sword-download {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.sword-download .cta-button {
+    font-size: 1.05rem;
+}
+
+/* ------------------------------------------------------------
    Responsive
    ------------------------------------------------------------ */
 @media (max-width: 640px) {
@@ -165,5 +219,44 @@
     .term-kanji {
         text-align: left;
         font-size: 1.1rem;
+    }
+}
+
+/* ------------------------------------------------------------
+   Student navigation on phones and tablets
+   style.css hides .nav-links below 768px; these rules bring the
+   Terminology | Sword Parts links back, stacked under the logo.
+   ------------------------------------------------------------ */
+@media (max-width: 768px) {
+    header nav {
+        flex-direction: column;
+        gap: 0.6rem;
+        padding: 0 1rem;
+    }
+
+    .logo .kamon {
+        width: 3rem;
+        height: 3rem;
+    }
+
+    .logo h1 {
+        font-size: 1.3rem;
+    }
+
+    .nav-links {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 0.9rem;
+        width: 100%;
+    }
+
+    .nav-links a {
+        font-size: 1.1rem;
+        padding: 0.3rem 0.2rem;
+    }
+
+    .notes-page {
+        padding-top: 10rem;
     }
 }

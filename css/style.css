@@ -635,7 +635,40 @@ footer .kanji {
    Responsive — Tablet (max 768px)
    ------------------------------------------------------------ */
 @media (max-width: 768px) {
-    .nav-links         { display: none; }
+    /* Mobile menu: logo stacked above the links, links wrap on one or two lines */
+    header nav {
+        flex-direction: column;
+        gap: 0.6rem;
+        padding: 0 1rem;
+    }
+
+    .logo .kamon {
+        width: 3rem;
+        height: 3rem;
+    }
+
+    .logo h1 {
+        font-size: 1.3rem;
+    }
+
+    .nav-links {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 0.9rem;
+        width: 100%;
+    }
+
+    .nav-links a {
+        font-size: 1rem;
+        padding: 0.3rem 0.2rem;
+    }
+
+    .hero {
+        padding-top: 9rem;
+        min-height: auto;
+    }
+
     .japanese-characters { display: none; }
     .katana-silhouette { display: none; }
     .hero::before      { display: none; }
